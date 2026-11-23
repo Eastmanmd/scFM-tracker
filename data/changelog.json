@@ -822,6 +822,182 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-11-23",
+   "events": [
+    {
+     "type": "rank_move",
+     "text": "TranscriptFormer climbs 3 places to #11 (score 50.8, +2.3).",
+     "models": [
+      "transcriptformer"
+     ]
+    },
+    {
+     "type": "upkeep",
+     "text": "TranscriptFormer's repository is being actively developed again.",
+     "models": [
+      "transcriptformer"
+     ]
+    },
+    {
+     "type": "upkeep",
+     "text": "AIDO.Cell's repository has slowed \u2014 no commit in over 90 days.",
+     "models": [
+      "aido-cell"
+     ]
+    },
+    {
+     "type": "milestone",
+     "text": "Cell2Sentence / C2S-Scale passes 100 citations.",
+     "models": [
+      "cell2sentence"
+     ]
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cGenome Sequencing and Analysis for Assessing Genetic Disease Risk: AI-Driven Frontiers and Breakthrough Directions\u201d (Methods in molecular biology) \u2014 covers scGPT.",
+     "models": [
+      "scgpt"
+     ],
+     "url": "https://doi.org/10.1007/978-1-0716-5695-2_7"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cThe Biodiversity Cell Atlas database: a curated resource for comparative single-cell genomics across the eukaryotic tree of life\u201d (Nucleic Acids Research) \u2014 covers UCE (Universal Cell Embeddings), TranscriptFormer.",
+     "models": [
+      "uce",
+      "transcriptformer"
+     ],
+     "url": "https://doi.org/10.1093/nar/gkag1160"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cBioXArena-Pro: a research-grade benchmark for autonomous biomedical machine learning agents\u201d (arXiv (Cornell University)) \u2014 covers scGPT.",
+     "models": [
+      "scgpt"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2611.13994"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cBenchmarking Recent Single-Cell Synthetic Data Generation Methods on the OneK1K Dataset\u201d (arXiv (Cornell University)) \u2014 covers scGPT.",
+     "models": [
+      "scgpt"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2610.31454"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cDCAF: Unifying Data Validity, Evaluation Validity and Predictive Modeling for Single-cell Perturbation Simulation\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers scGPT.",
+     "models": [
+      "scgpt"
+     ],
+     "url": "https://doi.org/10.64898/2026.10.13.758713"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cA Pitfall in the Evaluation of Gene Perturbation Models\u201d (arXiv (Cornell University)) \u2014 covers scGPT.",
+     "models": [
+      "scgpt"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2610.26267"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cCellChain: Benchmarking Cross-Scale Evidence Use for Perturbation Reasoning\u201d (arXiv (Cornell University)) \u2014 covers scGPT, Geneformer, scFoundation, Cell2Sentence / C2S-Scale, STATE.",
+     "models": [
+      "scgpt",
+      "geneformer",
+      "scfoundation",
+      "cell2sentence",
+      "state"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2610.16346"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cDo Perturbation Predictors Learn Gene Interactions? Diagnosing Extrapolation in Agentic Screening\u201d (arXiv (Cornell University)) \u2014 covers scGPT, Geneformer, scFoundation.",
+     "models": [
+      "scgpt",
+      "geneformer",
+      "scfoundation"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2610.18880"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cWhen Do Biological Reasoning Models Use Their Biological Inputs?\u201d (arXiv (Cornell University)) \u2014 covers Cell2Sentence / C2S-Scale.",
+     "models": [
+      "cell2sentence"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2610.00898"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cOmniVCBench: Benchmarking Evidence-Grounded Multimodal Reasoning Towards AI Virtual Cells\u201d (arXiv (Cornell University)) \u2014 covers scGPT, Geneformer, scFoundation.",
+     "models": [
+      "scgpt",
+      "geneformer",
+      "scfoundation"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2609.37773"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cRethinking Class Imbalance for Single-Cell Foundation Models: A Systematic Benchmark Across Architectures and Long-Tail Loss Functions\u201d (arXiv (Cornell University)) \u2014 covers scGPT, Geneformer, scBERT, scFoundation.",
+     "models": [
+      "scgpt",
+      "geneformer",
+      "scbert",
+      "scfoundation"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2609.23325"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cA leakage-controlled evaluation framework for ontology-grounded semantic representations of single-cell clusters\u201d (Research Square) \u2014 covers scGPT, Geneformer, scBERT, scFoundation.",
+     "models": [
+      "scgpt",
+      "geneformer",
+      "scbert",
+      "scfoundation"
+     ],
+     "url": "https://doi.org/10.21203/rs.3.rs-10394296/v1"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u2026and 32 further benchmarking papers."
+    },
+    {
+     "type": "citing",
+     "text": "479 other citing papers newly indexed, none of them evaluations."
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Cell2Sentence / C2S-Scale and LangCell.",
+     "models": [
+      "cell2sentence",
+      "langcell"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of CellFM and LangCell.",
+     "models": [
+      "cellfm",
+      "langcell"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of LangCell and TranscriptFormer.",
+     "models": [
+      "langcell",
+      "transcriptformer"
+     ]
+    }
+   ]
   }
  ]
 }

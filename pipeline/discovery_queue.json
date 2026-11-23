@@ -20,6 +20,26 @@
  "schema": 1,
  "candidates": [
   {
+   "key": "10.64898/2026.11.03.763968",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.03.763968",
+   "url": "https://doi.org/10.64898/2026.11.03.763968",
+   "title": "Where single-cell foundation models help: a public-data benchmark of annotation, in silico perturbation and gene regulatory inference",
+   "abstract": "Single-cell foundation models (FMs) are proposed as general tools for cell-type annotation, in silico perturbation and gene-regulatory-network (GRN) inference. To identify where they add value, we benchmarked five FMs (scGPT, Geneformer V1 and V2, Nicheformer, scFoundation), CellOracle, supervised perturbation models including STATE, and task-matched simple baselines on the same public data, from K562 Perturb-seq screens and primary cells to a brain organoid CRISPR screen, an in vivo Perturb-seq screen of the developing mouse cortex and lung cancer biopsies, using each model with its recommend",
+   "date": "2026-11-19",
+   "authors": "Cupaioli, F. A.",
+   "category": "bioinformatics",
+   "version": "3",
+   "matched_terms": [
+    "single cell foundation model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-09",
+   "status": "new",
+   "schema": 1
+  },
+  {
    "key": "10.64898/2026.11.08.765157",
    "source": "biorxiv",
    "doi": "10.64898/2026.11.08.765157",
@@ -36,26 +56,6 @@
    "matches_tracked_model": [],
    "guessed_name": "LingoCell",
    "first_seen": "2026-11-16",
-   "status": "new",
-   "schema": 1
-  },
-  {
-   "key": "10.64898/2026.11.03.763968",
-   "source": "biorxiv",
-   "doi": "10.64898/2026.11.03.763968",
-   "url": "https://doi.org/10.64898/2026.11.03.763968",
-   "title": "Where single-cell foundation models help: a benchmark of annotation, perturbation and regulatory inference against simple baselines",
-   "abstract": "Single-cell foundation models (FMs) are proposed as general tools for cell-type annotation, in silico perturbation and gene-regulatory-network (GRN) inference. To identify where they add value, we benchmarked five FMs (scGPT, Geneformer V1 and V2, Nicheformer, scFoundation), CellOracle, supervised perturbation models including STATE, and task-matched simple baselines on the same data, from K562 Perturb-seq screens and primary cells to healthy-donor and isogenic leukodystrophy brain organoids, a public organoid CRISPR screen and lung cancer biopsies. FMs were most useful when labels had to be t",
-   "date": "2026-11-10",
-   "authors": "Cupaioli, F. A.",
-   "category": "bioinformatics",
-   "version": "2",
-   "matched_terms": [
-    "single cell foundation model"
-   ],
-   "matches_tracked_model": [],
-   "guessed_name": null,
-   "first_seen": "2026-11-09",
    "status": "new",
    "schema": 1
   },
@@ -781,7 +781,7 @@
    "schema": 1
   }
  ],
- "updated": "2026-11-16",
+ "updated": "2026-11-23",
  "counts": {
   "new": 38
  }
