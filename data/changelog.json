@@ -998,6 +998,129 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "events": [
+    {
+     "type": "upkeep",
+     "text": "scFoundation's repository has gone dormant \u2014 no commit in over a year.",
+     "models": [
+      "scfoundation"
+     ]
+    },
+    {
+     "type": "upkeep",
+     "text": "Nicheformer's repository has gone dormant \u2014 no commit in over a year.",
+     "models": [
+      "nicheformer"
+     ]
+    },
+    {
+     "type": "milestone",
+     "text": "scPRINT passes 100 citations.",
+     "models": [
+      "scprint"
+     ]
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cZero-shot virtual knock-out rankings do not recover causal genes from observational single-cell data\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers Geneformer.",
+     "models": [
+      "geneformer"
+     ],
+     "url": "https://doi.org/10.64898/2026.11.21.768293"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cEvaluating Cross-Cohort Transfer and Model Explanations in a Fine-Tuned Single-Cell Foundation Model for Alzheimer\u2019s Disease\u201d (Proceedings of the AAAI Symposium Series) \u2014 covers scGPT.",
+     "models": [
+      "scgpt"
+     ],
+     "url": "https://doi.org/10.1609/aaaiss.v10i1.43538"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cBenchmarking Recent Single-Cell Synthetic Data Generation Methods on the OneK1K Dataset\u201d (arXiv) \u2014 covers Cell2Sentence / C2S-Scale.",
+     "models": [
+      "cell2sentence"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2610.31454"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cNeedles in the Haystack: Addressing Signal Dilution Improves scRNA-seq Perturbation Response Modeling and Evaluation\u201d (International Conference on Machine Learning) \u2014 covers scGPT, Geneformer, STATE.",
+     "models": [
+      "scgpt",
+      "geneformer",
+      "state"
+     ]
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cRethinking Class Imbalance for Single-Cell Foundation Models: A Systematic Benchmark Across Architectures and Long-Tail Loss Functions\u201d (arXiv) \u2014 covers CellPLM.",
+     "models": [
+      "cellplm"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2609.23325"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cPertReason: A Knowledge-Grounded Benchmark and Framework for Cell-State-Conditioned Mechanistic Reasoning of Perturbation Effects\u201d (arXiv) \u2014 covers Cell2Sentence / C2S-Scale.",
+     "models": [
+      "cell2sentence"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2607.18777"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cSC-Arena: A Natural Language Benchmark for Single-Cell Reasoning with Knowledge-Augmented Evaluation\u201d (International Conference on Learning Representations) \u2014 covers Cell2Sentence / C2S-Scale.",
+     "models": [
+      "cell2sentence"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2602.23199"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cCellBench: task-dependent performance and generalization limits of single-cell foundation models\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers scBERT, GeneCompass, SCimilarity, CellFM, scPRINT, TranscriptFormer.",
+     "models": [
+      "scbert",
+      "genecompass",
+      "scimilarity",
+      "cellfm",
+      "scprint",
+      "transcriptformer"
+     ],
+     "url": "https://doi.org/10.64898/2026.04.01.714123"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cSemi-Supervised Blind Quality Assessment with Confidence-quantifiable Pseudo-label Learning for Authentic Images\u201d (International Conference on Machine Learning) \u2014 covers LangCell.",
+     "models": [
+      "langcell"
+     ]
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cPerturBench: Benchmarking Machine Learning Models for Cellular Perturbation Analysis\u201d (neural information processing systems) \u2014 covers scGPT.",
+     "models": [
+      "scgpt"
+     ],
+     "url": "https://doi.org/10.52202/085713-3225"
+    },
+    {
+     "type": "citing",
+     "text": "106 other citing papers newly indexed, none of them evaluations."
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Cell2Sentence / C2S-Scale and CellFM.",
+     "models": [
+      "cell2sentence",
+      "cellfm"
+     ]
+    }
+   ]
   }
  ]
 }

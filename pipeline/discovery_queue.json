@@ -20,22 +20,122 @@
  "schema": 1,
  "candidates": [
   {
+   "key": "10.64898/2026.11.27.769702",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.27.769702",
+   "url": "https://doi.org/10.64898/2026.11.27.769702",
+   "title": "General-purpose LLMs outperform single-cell language models at cell type annotation when expected types are known",
+   "abstract": "Cell type annotation is the first interpretive step in almost every single-cell RNA sequencing study. General-purpose large language models (LLMs) can assign cell type labels to single cells in a zero-shot setting, without ask-specific fine-tuning. In contrast, domain-adapted single-cell language models (scLMs) are trained on gene expression paired with text. Benchmarks comparing them cover only a subset of scLMs and provide models with different contextual information, such as a list of expected cell types, leaving the effect of context on annotation performance unclear. We built a benchmarki",
+   "date": "2026-11-30",
+   "authors": "Brunn, N.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "cell language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.26.769597",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.26.769597",
+   "url": "https://doi.org/10.64898/2026.11.26.769597",
+   "title": "Task-aligned foundation model representations enable single-cell cytokine response inference",
+   "abstract": "Inferring cellular responses from single-cell transcriptomes requires interpreting changes relative to an appropriate baseline while retaining cell-type context. Here we present CYTAP, which adapts frozen single-cell foundation model embeddings for cytokine-response inference by combining donor-adjusted receiver states with deviations from matched control centroids. CYTAP uses a shared classifier to assign relative single-cell response scores across 90 cytokines and supports unpaired analyses using counterfactual control references. Baseline-relative representations improved held-out-donor pre",
+   "date": "2026-11-27",
+   "authors": "Jeong, Y. L.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "single cell foundation model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "CYTAP",
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.25.769274",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.25.769274",
+   "url": "https://doi.org/10.64898/2026.11.25.769274",
+   "title": "GNEval: A Context-Specific Benchmark for Gene Network Inference with Single-Cell Foundation Models",
+   "abstract": "Gene network (GN) inference plays a critical role in understanding gene relationships and their roles in biological functions and diseases. Existing single-cell GN inference methods often rely on limited data from individual studies. Single-cell foundation models, pretrained on large and diverse datasets, provide a range of gene-gene association signals that offer a promising basis for GN inference. However, it remains unclear which GN properties these signals capture and how they compare with domain-specific methods. To address this gap, we introduce GNEval, a unified benchmark for evaluating",
+   "date": "2026-11-27",
+   "authors": "Hu, T.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "single cell foundation model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "GNEval",
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.24.768376",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.24.768376",
+   "url": "https://doi.org/10.64898/2026.11.24.768376",
+   "title": "Do single-cell foundation models need 512 dimensions for one number?",
+   "abstract": "Single-cell foundation models represent counts through high-dimensional value embeddings or ranked feature tokens. We asked how many dimensions counts need and what network computes. In a controlled Transformer, a four-dimensional value track separated from a wide gene-identity backbone retains nearly all masked-prediction net gain; a straight line replaces pretrained value curves with little transfer loss. Across evaluated cohorts, clamping detected-gene values retains most gain in annotation, surface-protein prediction and perturbation-shift consistency, consistent with the prevalence of sin",
+   "date": "2026-11-26",
+   "authors": "Zhang, L.",
+   "category": "cell biology",
+   "version": "1",
+   "matched_terms": [
+    "single cell foundation model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
    "key": "10.64898/2026.11.03.763968",
    "source": "biorxiv",
    "doi": "10.64898/2026.11.03.763968",
    "url": "https://doi.org/10.64898/2026.11.03.763968",
    "title": "Where single-cell foundation models help: a public-data benchmark of annotation, in silico perturbation and gene regulatory inference",
-   "abstract": "Single-cell foundation models (FMs) are proposed as general tools for cell-type annotation, in silico perturbation and gene-regulatory-network (GRN) inference. To identify where they add value, we benchmarked five FMs (scGPT, Geneformer V1 and V2, Nicheformer, scFoundation), CellOracle, supervised perturbation models including STATE, and task-matched simple baselines on the same public data, from K562 Perturb-seq screens and primary cells to a brain organoid CRISPR screen, an in vivo Perturb-seq screen of the developing mouse cortex and lung cancer biopsies, using each model with its recommend",
-   "date": "2026-11-19",
+   "abstract": "Single-cell foundation models (FMs) are proposed as general tools for cell-type annotation, in silico perturbation and gene-regulatory-network inference. We benchmarked five FMs (scGPT, Geneformer V1 and V2, Nicheformer, scFoundation), four newer FMs, CellOracle, supervised perturbation models and task-matched simple baselines on public data, from Perturb-seq screens of cell lines and primary T cells to a brain organoid screen, the developing mouse cortex and lung cancer biopsies, under an analysis plan fixed before the new results. FMs helped most when labels were transferred across species: ",
+   "date": "2026-11-26",
    "authors": "Cupaioli, F. A.",
    "category": "bioinformatics",
-   "version": "3",
+   "version": "4",
    "matched_terms": [
     "single cell foundation model"
    ],
    "matches_tracked_model": [],
    "guessed_name": null,
    "first_seen": "2026-11-09",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.04.01.714123",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.04.01.714123",
+   "url": "https://doi.org/10.64898/2026.04.01.714123",
+   "title": "CellBench: task-dependent performance and generalization limits of single-cell foundation models",
+   "abstract": "Single-cell foundation models (scFMs) are increasingly used for transcriptomic analysis, yet it remains unclear what biological information their embeddings preserve and when they outperform dataset-fitted methods. Here, we present CellBench, a unified benchmark of frozen scFM representations across tissues, species, and genetic perturbation screens. We find that different models capture distinct aspects of cellular biology, while classical baselines remain competitive across tasks. Human-pretrained representations transfer to supervised mouse analyses, but under a shared decoder they fail to ",
+   "date": "2026-11-23",
+   "authors": "Xu, Y.",
+   "category": "cell biology",
+   "version": "3",
+   "matched_terms": [
+    "single cell foundation model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "CellBench",
+   "first_seen": "2026-11-30",
    "status": "new",
    "schema": 1
   },
@@ -781,8 +881,8 @@
    "schema": 1
   }
  ],
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "counts": {
-  "new": 38
+  "new": 43
  }
 }
