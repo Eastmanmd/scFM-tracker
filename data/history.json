@@ -4058,6 +4058,239 @@
      "runnable": 0.2
     }
    }
+  },
+  {
+   "date": "2026-12-07",
+   "models": {
+    "scgpt": {
+     "citations": 2190,
+     "stars": 1686,
+     "downloads": 0,
+     "biology_share": 0.093,
+     "rank": 1,
+     "score": 89.8,
+     "license": "MIT",
+     "upkeep": "slowing",
+     "benchmark": 175,
+     "runnable": 1.0
+    },
+    "geneformer": {
+     "citations": 1801,
+     "stars": 0,
+     "downloads": 1438,
+     "biology_share": 0.112,
+     "rank": 2,
+     "score": 84.3,
+     "license": "Apache-2.0",
+     "upkeep": "active",
+     "benchmark": 138,
+     "runnable": 0.6
+    },
+    "state": {
+     "citations": 253,
+     "stars": 755,
+     "downloads": 788,
+     "biology_share": 0.064,
+     "rank": 3,
+     "score": 72.4,
+     "license": "NOASSERTION",
+     "upkeep": "slowing",
+     "benchmark": 30,
+     "runnable": 0.85
+    },
+    "scfoundation": {
+     "citations": 1018,
+     "stars": 435,
+     "downloads": 0,
+     "biology_share": 0.071,
+     "rank": 4,
+     "score": 69.2,
+     "license": "Apache-2.0",
+     "upkeep": "dormant",
+     "benchmark": 95,
+     "runnable": 0.15
+    },
+    "scbert": {
+     "citations": 867,
+     "stars": 364,
+     "downloads": 0,
+     "biology_share": 0.043,
+     "rank": 5,
+     "score": 66.4,
+     "license": "GPL-3.0",
+     "upkeep": "dormant",
+     "benchmark": 64,
+     "runnable": 0.35
+    },
+    "uce": {
+     "citations": 296,
+     "stars": 360,
+     "downloads": 0,
+     "biology_share": 0.076,
+     "rank": 6,
+     "score": 58.5,
+     "license": "MIT",
+     "upkeep": "slowing",
+     "benchmark": 37,
+     "runnable": 0.35
+    },
+    "scimilarity": {
+     "citations": 242,
+     "stars": 270,
+     "downloads": 0,
+     "biology_share": 0.195,
+     "rank": 7,
+     "score": 57.8,
+     "license": "NOASSERTION",
+     "upkeep": "slowing",
+     "benchmark": 19,
+     "runnable": 0.75
+    },
+    "nicheformer": {
+     "citations": 299,
+     "stars": 181,
+     "downloads": 0,
+     "biology_share": 0.144,
+     "rank": 8,
+     "score": 56.8,
+     "license": "BSD-3-Clause",
+     "upkeep": "dormant",
+     "benchmark": 22,
+     "runnable": 0.35
+    },
+    "cell2sentence": {
+     "citations": 135,
+     "stars": 905,
+     "downloads": 0,
+     "biology_share": 0.034,
+     "rank": 9,
+     "score": 55.5,
+     "license": "Apache-2.0",
+     "upkeep": "active",
+     "benchmark": 12,
+     "runnable": 0.75
+    },
+    "genecompass": {
+     "citations": 218,
+     "stars": 125,
+     "downloads": 0,
+     "biology_share": 0.056,
+     "rank": 10,
+     "score": 50.9,
+     "license": null,
+     "upkeep": "slowing",
+     "benchmark": 17,
+     "runnable": 0.35
+    },
+    "scprint": {
+     "citations": 109,
+     "stars": 165,
+     "downloads": 0,
+     "biology_share": 0.062,
+     "rank": 11,
+     "score": 50.0,
+     "license": "GPL-3.0",
+     "upkeep": "slowing",
+     "benchmark": 16,
+     "runnable": 0.75
+    },
+    "transcriptformer": {
+     "citations": 92,
+     "stars": 174,
+     "downloads": 0,
+     "biology_share": 0.074,
+     "rank": 12,
+     "score": 49.9,
+     "license": "MIT",
+     "upkeep": "active",
+     "benchmark": 11,
+     "runnable": 0.7
+    },
+    "cellplm": {
+     "citations": 153,
+     "stars": 109,
+     "downloads": 0,
+     "biology_share": 0.007,
+     "rank": 13,
+     "score": 49.5,
+     "license": "BSD-2-Clause",
+     "upkeep": "dormant",
+     "benchmark": 16,
+     "runnable": 0.6
+    },
+    "cellfm": {
+     "citations": 159,
+     "stars": 117,
+     "downloads": 0,
+     "biology_share": 0.085,
+     "rank": 14,
+     "score": 48.4,
+     "license": "NOASSERTION",
+     "upkeep": "active",
+     "benchmark": 15,
+     "runnable": 0.15
+    },
+    "aido-cell": {
+     "citations": 32,
+     "stars": 128,
+     "downloads": 213,
+     "biology_share": 0.0,
+     "rank": 15,
+     "score": 42.1,
+     "license": "NOASSERTION",
+     "upkeep": "slowing",
+     "benchmark": 4,
+     "runnable": 0.75
+    },
+    "scmulan": {
+     "citations": 63,
+     "stars": 64,
+     "downloads": 0,
+     "biology_share": 0.0,
+     "rank": 16,
+     "score": 34.6,
+     "license": "MIT",
+     "upkeep": "dormant",
+     "benchmark": 3,
+     "runnable": 0.3
+    },
+    "langcell": {
+     "citations": 58,
+     "stars": 70,
+     "downloads": 0,
+     "biology_share": 0.0,
+     "rank": 17,
+     "score": 34.3,
+     "license": "MIT",
+     "upkeep": "dormant",
+     "benchmark": 5,
+     "runnable": 0.25
+    },
+    "tgpt": {
+     "citations": 94,
+     "stars": 0,
+     "downloads": 0,
+     "biology_share": 0.049,
+     "rank": 18,
+     "score": 29.9,
+     "license": null,
+     "upkeep": "unknown",
+     "benchmark": 11,
+     "runnable": null
+    },
+    "cellhermes": {
+     "citations": 9,
+     "stars": 34,
+     "downloads": 18,
+     "biology_share": 0.0,
+     "rank": 19,
+     "score": 19.6,
+     "license": "GPL-3.0",
+     "upkeep": "slowing",
+     "benchmark": 0,
+     "runnable": 0.2
+    }
+   }
   }
  ]
 }

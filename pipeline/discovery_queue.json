@@ -20,6 +20,66 @@
  "schema": 1,
  "candidates": [
   {
+   "key": "10.64898/2026.11.03.763968",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.03.763968",
+   "url": "https://doi.org/10.64898/2026.11.03.763968",
+   "title": "Where single-cell foundation models help: a public-data benchmark of annotation, in silico perturbation and gene regulatory inference",
+   "abstract": "Single-cell foundation models (FMs) are proposed as general tools for cell-type annotation, in silico perturbation and gene-regulatory-network inference. We benchmarked five FMs (scGPT, Geneformer V1 and V2, Nicheformer, scFoundation), four newer FMs, CellOracle, supervised perturbation models and task-matched simple baselines on public data, from Perturb-seq screens of cell lines and primary T cells to a brain organoid screen, the developing mouse cortex and lung cancer biopsies, under an analysis plan fixed before the new results. FMs helped most when labels were transferred across species: ",
+   "date": "2026-12-06",
+   "authors": "Cupaioli, F. A.",
+   "category": "bioinformatics",
+   "version": "5",
+   "matched_terms": [
+    "single cell foundation model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-09",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.12.01.770603",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.12.01.770603",
+   "url": "https://doi.org/10.64898/2026.12.01.770603",
+   "title": "C/EBP\u03b3-Associated Iron-Stress Dysregulation Links TDP-43 Pathology to Motor Neuron Vulnerability Providing Potential New Insights into Amyotrophic Lateral Sclerosis Pathogenesis",
+   "abstract": "Amyotrophic lateral sclerosis (ALS) is characterized by selective motor neuron degeneration and cytoplasmic accumulation of TDP-43, yet the cellular stresses contributing to these pathological features remain unclear. Here we identify a link between iron-associated stress and TDP-43 pathology in vulnerable motor neurons. Analysis of human ALS/frontotemporal dementia (FTD) single-nucleus transcriptomic data, combined with single-cell foundation-model approaches, revealed distinct redox and lipid metabolic programmes associated with corticospinal motor neuron vulnerability and identified C/EBP{g",
+   "date": "2026-12-02",
+   "authors": "Jiang, R.",
+   "category": "neuroscience",
+   "version": "1",
+   "matched_terms": [
+    "single cell foundation model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.03.04.709491",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.03.04.709491",
+   "url": "https://doi.org/10.64898/2026.03.04.709491",
+   "title": "What Do Biological Foundation Models Compute? Sparse Autoencoders from Feature Recovery to Mechanistic Interpretability",
+   "abstract": "Foundation models trained on protein and DNA sequences are increasingly used to interpret variants, design drugs, and predict gene regulation. Existing methods can reveal what biological information these models encode, leaving open how that information shapes their predictions. Sparse autoencoders decompose model activations into features, with only a small subset active for a given input. Some of these features align with recognizable biological concepts. We review studies of sparse dictionary learning published or posted from 2024 to 2026. They cover protein and genomic language models, pat",
+   "date": "2026-12-01",
+   "authors": "Makus, Y. V.",
+   "category": "bioinformatics",
+   "version": "2",
+   "matched_terms": [
+    "single cell foundation model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
    "key": "10.64898/2026.11.27.769702",
    "source": "biorxiv",
    "doi": "10.64898/2026.11.27.769702",
@@ -36,6 +96,26 @@
    "matches_tracked_model": [],
    "guessed_name": null,
    "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "arxiv:2611.40040",
+   "source": "arxiv",
+   "doi": null,
+   "url": "https://arxiv.org/abs/2611.40040v1",
+   "title": "Do single-cell foundation models need 512 dimensions for one number?",
+   "abstract": "Single-cell foundation models represent counts through high-dimensional value embeddings or ranked feature tokens. We asked how many dimensions counts need and what the network computes. In a controlled Transformer, a four-dimensional value track separated from a wide gene-identity backbone retains nearly all masked-prediction net gain, and an affine value encoder replaces pretrained value curves with little transfer loss. Across cohorts, clamping detected-gene values retains most gain in annotation, surface-protein prediction and perturbation-shift consistency, consistent with prevalent singl",
+   "date": "2026-11-29",
+   "authors": "Lecheng Zhang",
+   "category": "cs.LG",
+   "version": null,
+   "matched_terms": [
+    "single cell foundation model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-07",
    "status": "new",
    "schema": 1
   },
@@ -96,26 +176,6 @@
    "matches_tracked_model": [],
    "guessed_name": null,
    "first_seen": "2026-11-30",
-   "status": "new",
-   "schema": 1
-  },
-  {
-   "key": "10.64898/2026.11.03.763968",
-   "source": "biorxiv",
-   "doi": "10.64898/2026.11.03.763968",
-   "url": "https://doi.org/10.64898/2026.11.03.763968",
-   "title": "Where single-cell foundation models help: a public-data benchmark of annotation, in silico perturbation and gene regulatory inference",
-   "abstract": "Single-cell foundation models (FMs) are proposed as general tools for cell-type annotation, in silico perturbation and gene-regulatory-network inference. We benchmarked five FMs (scGPT, Geneformer V1 and V2, Nicheformer, scFoundation), four newer FMs, CellOracle, supervised perturbation models and task-matched simple baselines on public data, from Perturb-seq screens of cell lines and primary T cells to a brain organoid screen, the developing mouse cortex and lung cancer biopsies, under an analysis plan fixed before the new results. FMs helped most when labels were transferred across species: ",
-   "date": "2026-11-26",
-   "authors": "Cupaioli, F. A.",
-   "category": "bioinformatics",
-   "version": "4",
-   "matched_terms": [
-    "single cell foundation model"
-   ],
-   "matches_tracked_model": [],
-   "guessed_name": null,
-   "first_seen": "2026-11-09",
    "status": "new",
    "schema": 1
   },
@@ -881,8 +941,8 @@
    "schema": 1
   }
  ],
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "counts": {
-  "new": 43
+  "new": 46
  }
 }

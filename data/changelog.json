@@ -1121,6 +1121,149 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "events": [
+    {
+     "type": "rank_move",
+     "text": "scPRINT climbs 2 places to #11 (score 50.0, -0.5).",
+     "models": [
+      "scprint"
+     ]
+    },
+    {
+     "type": "upkeep",
+     "text": "GeneCompass's repository has slowed \u2014 no commit in over 90 days.",
+     "models": [
+      "genecompass"
+     ]
+    },
+    {
+     "type": "milestone",
+     "text": "STATE passes 250 citations.",
+     "models": [
+      "state"
+     ]
+    },
+    {
+     "type": "milestone",
+     "text": "scFoundation passes 1,000 citations.",
+     "models": [
+      "scfoundation"
+     ]
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cFrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development\u201d (arXiv) \u2014 covers STATE.",
+     "models": [
+      "state"
+     ]
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cFantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research\u201d (arXiv) \u2014 covers scGPT, Geneformer, UCE (Universal Cell Embeddings), CellPLM, SCimilarity, scPRINT.",
+     "models": [
+      "scgpt",
+      "geneformer",
+      "uce",
+      "cellplm",
+      "scimilarity",
+      "scprint"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2612.03329"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cCross-tissue transfer of probes and thresholds for gene regulatory network evaluation with scGPT and geneformer\u201d (PLoS ONE) \u2014 covers scGPT, Geneformer, scPRINT.",
+     "models": [
+      "scgpt",
+      "geneformer",
+      "scprint"
+     ],
+     "url": "https://doi.org/10.1371/journal.pone.0352924"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cSynthetic Participants for Real Interventions: The Limits of Augmenting Behavioral RCTs with Fine-Tuned LLMs\u201d (arXiv) \u2014 covers Geneformer.",
+     "models": [
+      "geneformer"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2611.38608"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cGNEval: A Context-Specific Benchmark for Gene Network Inference with Single-Cell Foundation Models\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers scGPT, Geneformer, scFoundation, UCE (Universal Cell Embeddings), GeneCompass, scPRINT.",
+     "models": [
+      "scgpt",
+      "geneformer",
+      "scfoundation",
+      "uce",
+      "genecompass",
+      "scprint"
+     ],
+     "url": "https://doi.org/10.64898/2026.11.25.769274"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cDo single-cell foundation models need 512 dimensions for one number?\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers scGPT, Geneformer, scFoundation, STATE.",
+     "models": [
+      "scgpt",
+      "geneformer",
+      "scfoundation",
+      "state"
+     ],
+     "url": "https://doi.org/10.64898/2026.11.24.768376"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cToward immune virtual cells: an immune-aware benchmark of perturbation-prediction generalization\u201d (Briefings in Bioinformatics) \u2014 covers scGPT, Geneformer, scBERT, scFoundation, UCE (Universal Cell Embeddings), STATE.",
+     "models": [
+      "scgpt",
+      "geneformer",
+      "scbert",
+      "scfoundation",
+      "uce",
+      "state"
+     ],
+     "url": "https://doi.org/10.1093/bib/bbag664"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cRethinking machine learning in clinical transcriptomics: a comprehensive benchmarking study\u201d (Briefings in Bioinformatics) \u2014 covers Geneformer.",
+     "models": [
+      "geneformer"
+     ],
+     "url": "https://doi.org/10.1093/bib/bbag636"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cStereoPep: Do Molecular Models Understand Stereochemistry? A Benchmark on Synthetic Diastereomeric Peptides\u201d (ChemRxiv) \u2014 covers Geneformer.",
+     "models": [
+      "geneformer"
+     ],
+     "url": "https://doi.org/10.26434/chemrxiv.15003812/v1"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cCellBench: task-dependent performance and generalization limits of single-cell foundation models\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers UCE (Universal Cell Embeddings).",
+     "models": [
+      "uce"
+     ],
+     "url": "https://doi.org/10.64898/2026.04.01.714123"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cAprendizado de representa\u00e7\u00f5es em grafos aplicado a imagens\u201d (Lume (Universidade Federal do Rio Grande do Sul)) \u2014 covers scGPT.",
+     "models": [
+      "scgpt"
+     ]
+    },
+    {
+     "type": "citing",
+     "text": "103 other citing papers newly indexed, none of them evaluations."
+    }
+   ]
   }
  ]
 }
